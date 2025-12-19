@@ -1,0 +1,6 @@
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/NourYehia10/software_project-frontend.git
+[submodule "backend"]
+	path = backend
+	url = https://github.com/MohammedHesham3/Website-MVC-.git
